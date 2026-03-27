@@ -114,14 +114,3 @@ Estou sempre em busca de evolução na área de tecnologia, com o objetivo de co
 
 <br/>
 <br/>
-
-### 📊 Estatísticas
-
-<p>
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViniciusVas&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-</p>
